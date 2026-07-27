@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-
-.vscode/
-
-results.csv
-cleaned_results.csv
